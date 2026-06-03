@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ord_123456",
+    "status": "assigned",
+    "items": 12,
+    "timeRemaining": "15:00",
+    "earnings": 45,
+    "createdAt": "2023-10-27T10:00:00Z",
+    "products": [
+      {
+        "id": "p1",
+        "name": "Amul Taaza Toned Fresh Milk",
+        "quantity": 2,
+        "weight": "500 ml",
+        "aisle": "A2",
+        "shelf": "S3",
+        "picked": false
+      },
+      {
+        "id": "p2",
+        "name": "Aashirvaad Superior MP Atta",
+        "quantity": 1,
+        "weight": "5 kg",
+        "aisle": "B1",
+        "shelf": "S1",
+        "picked": false
+      },
+      {
+        "id": "p3",
+        "name": "Tata Salt",
+        "quantity": 1,
+        "weight": "1 kg",
+        "aisle": "B2",
+        "shelf": "S4",
+        "picked": false
+      }
+    ]
+  },
+  {
+    "id": "ord_123457",
+    "status": "picking",
+    "items": 5,
+    "timeRemaining": "08:30",
+    "earnings": 25,
+    "createdAt": "2023-10-27T10:15:00Z",
+    "products": [
+      {
+        "id": "p4",
+        "name": "Surf Excel Easy Wash Detergent Powder",
+        "quantity": 1,
+        "weight": "1.5 kg",
+        "aisle": "C3",
+        "shelf": "S2",
+        "picked": true
+      },
+      {
+        "id": "p5",
+        "name": "Maggi 2-Minute Instant Noodles",
+        "quantity": 4,
+        "weight": "70 g",
+        "aisle": "D1",
+        "shelf": "S1",
+        "picked": false
+      }
+    ]
+  },
+  {
+    "id": "ord_123458",
+    "status": "completed",
+    "items": 8,
+    "timeRemaining": "00:00",
+    "earnings": 35,
+    "createdAt": "2023-10-27T08:30:00Z",
+    "products": []
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "h2",
+    "cityId": "c1",
+    "name": "Koramangala Hub",
+    "address": "80ft Road, Koramangala",
+    "distance": "5.2 km",
+    "capacity": "medium",
+    "status": "active"
+  }
+]

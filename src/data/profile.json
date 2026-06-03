@@ -1,0 +1,20 @@
+{
+  "id": "p_987654321",
+  "name": "Rahul Kumar",
+  "phone": "+91 98765 43210",
+  "pickerId": "PKR-8842",
+  "rating": 4.8,
+  "hub": {
+    "id": "h1",
+    "name": "Indiranagar Hub"
+  },
+  "kycStatus": "verified",
+  "bankDetails": {
+    "accountNumber": "XXXXX1234",
+    "bankName": "HDFC Bank",
+    "ifsc": "HDFC0001234"
+  },
+  "joinDate": "2023-01-15T00:00:00Z",
+  "vehicle": "Two Wheeler",
+  "avatar": "https://i.pravatar.cc/150?img=11"
+}

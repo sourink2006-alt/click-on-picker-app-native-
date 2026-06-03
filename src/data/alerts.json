@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "title": "High Demand Alert!",
+    "message": "Surge pricing active in your area. Earn 1.5x on next 5 orders.",
+    "type": "surge",
+    "createdAt": "2023-10-27T09:00:00Z",
+    "read": false
+  },
+  {
+    "id": "a2",
+    "title": "System Update",
+    "message": "App maintenance scheduled for tonight from 2 AM to 4 AM.",
+    "type": "info",
+    "createdAt": "2023-10-26T18:00:00Z",
+    "read": true
+  },
+  {
+    "id": "a3",
+    "title": "Weekly Payout Successful",
+    "message": "Your weekly earnings of ₹4,250 have been credited to your bank account.",
+    "type": "success",
+    "createdAt": "2023-10-25T10:00:00Z",
+    "read": true
+  }
+]

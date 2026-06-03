@@ -1,0 +1,32 @@
+[
+  {
+    "id": "c1",
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "status": "active"
+  },
+  {
+    "id": "c2",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "status": "coming_soon"
+  },
+  {
+    "id": "c3",
+    "name": "Delhi",
+    "state": "Delhi",
+    "status": "coming_soon"
+  },
+  {
+    "id": "c4",
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "status": "coming_soon"
+  },
+  {
+    "id": "c5",
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "status": "coming_soon"
+  }
+]

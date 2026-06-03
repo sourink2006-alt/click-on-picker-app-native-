@@ -1,0 +1,41 @@
+{
+  "today": {
+    "totalEarnings": 850,
+    "ordersCompleted": 24,
+    "timeOnline": "5h 30m",
+    "incentives": 150
+  },
+  "weekly": {
+    "totalEarnings": 4250,
+    "ordersCompleted": 112,
+    "timeOnline": "32h 15m",
+    "incentives": 600
+  },
+  "history": [
+    {
+      "date": "2023-10-27",
+      "earnings": 850,
+      "orders": 24
+    },
+    {
+      "date": "2023-10-26",
+      "earnings": 920,
+      "orders": 28
+    },
+    {
+      "date": "2023-10-25",
+      "earnings": 780,
+      "orders": 22
+    },
+    {
+      "date": "2023-10-24",
+      "earnings": 810,
+      "orders": 25
+    },
+    {
+      "date": "2023-10-23",
+      "earnings": 890,
+      "orders": 26
+    }
+  ]
+}
